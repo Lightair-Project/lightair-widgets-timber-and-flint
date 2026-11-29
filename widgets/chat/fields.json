@@ -1,0 +1,106 @@
+{
+ "maxMessages": {
+  "type": "slider",
+  "label": "Messages shown",
+  "value": 7,
+  "min": 1,
+  "max": 16,
+  "step": 1,
+  "group": "Chat"
+ },
+ "lifetime": {
+  "type": "number",
+  "label": "Hide after (seconds, 0: never)",
+  "value": 0,
+  "min": 0,
+  "max": 600,
+  "group": "Chat"
+ },
+ "hideCommands": {
+  "type": "checkbox",
+  "label": "Hide commands (!…)",
+  "value": true,
+  "group": "Chat"
+ },
+ "hideUsers": {
+  "type": "text",
+  "label": "Hide these names (bots)",
+  "value": "",
+  "group": "Chat"
+ },
+ "showBadges": {
+  "type": "checkbox",
+  "label": "Role badges",
+  "value": true,
+  "group": "Chat"
+ },
+ "showPlatform": {
+  "type": "checkbox",
+  "label": "Platform icons",
+  "value": true,
+  "group": "Chat"
+ },
+ "ownColours": {
+  "type": "checkbox",
+  "label": "Viewers' own name colours",
+  "value": false,
+  "group": "Chat"
+ },
+ "material": {
+  "type": "dropdown",
+  "label": "Material set",
+  "value": "Timber",
+  "options": {
+   "Timber": "Timber",
+   "Stone": "Stone",
+   "Leather": "Leather"
+  },
+  "group": "Look"
+ },
+ "time": {
+  "type": "dropdown",
+  "label": "Time of day",
+  "value": "Day",
+  "options": {
+   "Day": "Day",
+   "Dusk": "Dusk",
+   "Night": "Night"
+  },
+  "group": "Look"
+ },
+ "cycleTime": {
+  "type": "button",
+  "label": "Cycle day / dusk / night",
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ember accent",
+  "value": "#E8832B",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

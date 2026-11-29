@@ -1,0 +1,112 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Label",
+  "value": "Days survived",
+  "group": "Counter"
+ },
+ "step": {
+  "type": "number",
+  "label": "Step",
+  "value": 1,
+  "min": 1,
+  "group": "Counter"
+ },
+ "increment": {
+  "type": "button",
+  "label": "+ Next day",
+  "group": "Counter"
+ },
+ "decrement": {
+  "type": "button",
+  "label": "− Previous day",
+  "group": "Counter"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset to 0",
+  "group": "Counter"
+ },
+ "showBest": {
+  "type": "checkbox",
+  "label": "Show best run",
+  "value": true,
+  "group": "Counter"
+ },
+ "bestLabel": {
+  "type": "text",
+  "label": "Best run label",
+  "value": "Best run",
+  "group": "Counter"
+ },
+ "unit": {
+  "type": "text",
+  "label": "Unit",
+  "value": "days",
+  "group": "Counter"
+ },
+ "bestRun": {
+  "type": "number",
+  "label": "Starting best run",
+  "value": 0,
+  "min": 0,
+  "group": "Counter"
+ },
+ "material": {
+  "type": "dropdown",
+  "label": "Material set",
+  "value": "Timber",
+  "options": {
+   "Timber": "Timber",
+   "Stone": "Stone",
+   "Leather": "Leather"
+  },
+  "group": "Look"
+ },
+ "time": {
+  "type": "dropdown",
+  "label": "Time of day",
+  "value": "Day",
+  "options": {
+   "Day": "Day",
+   "Dusk": "Dusk",
+   "Night": "Night"
+  },
+  "group": "Look"
+ },
+ "cycleTime": {
+  "type": "button",
+  "label": "Cycle day / dusk / night",
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ember accent",
+  "value": "#E8832B",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

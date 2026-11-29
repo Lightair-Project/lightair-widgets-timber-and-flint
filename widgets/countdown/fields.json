@@ -1,0 +1,110 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "Nightfall in",
+  "group": "Countdown"
+ },
+ "mode": {
+  "type": "dropdown",
+  "label": "Counts down",
+  "value": "length",
+  "options": {
+   "length": "For a length of time",
+   "until": "Until a time of day"
+  },
+  "group": "Countdown"
+ },
+ "minutes": {
+  "type": "number",
+  "label": "Minutes",
+  "value": 5,
+  "min": 1,
+  "max": 600,
+  "group": "Countdown"
+ },
+ "until": {
+  "type": "text",
+  "label": "Until (24-hour time, e.g. 20:00)",
+  "value": "20:00",
+  "group": "Countdown"
+ },
+ "doneText": {
+  "type": "text",
+  "label": "When it ends",
+  "value": "Night has fallen",
+  "group": "Countdown"
+ },
+ "start": {
+  "type": "button",
+  "label": "Start",
+  "group": "Countdown"
+ },
+ "pause": {
+  "type": "button",
+  "label": "Pause",
+  "group": "Countdown"
+ },
+ "reset": {
+  "type": "button",
+  "label": "Reset",
+  "group": "Countdown"
+ },
+ "material": {
+  "type": "dropdown",
+  "label": "Material set",
+  "value": "Timber",
+  "options": {
+   "Timber": "Timber",
+   "Stone": "Stone",
+   "Leather": "Leather"
+  },
+  "group": "Look"
+ },
+ "time": {
+  "type": "dropdown",
+  "label": "Time of day",
+  "value": "Day",
+  "options": {
+   "Day": "Day",
+   "Dusk": "Dusk",
+   "Night": "Night"
+  },
+  "group": "Look"
+ },
+ "cycleTime": {
+  "type": "button",
+  "label": "Cycle day / dusk / night",
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ember accent",
+  "value": "#E8832B",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

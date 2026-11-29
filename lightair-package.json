@@ -1,0 +1,53 @@
+{
+ "id": "io.github.lightair-project.timber-and-flint",
+ "name": "Timber & Flint",
+ "version": "1.0.0",
+ "lightair": ">=1.1 <2",
+ "licence": "MIT AND OFL-1.1",
+ "author": "Lightair",
+ "description": "A survival-craft set in wood, stone and leather plates with stamped lettering: alerts, chat, camp log, days survived, stash list, crafting goal, countdown, ticker and socials.",
+ "platforms": [
+  "macos",
+  "windows",
+  "ios",
+  "android"
+ ],
+ "contents": [
+  {
+   "kind": "widget",
+   "path": "widgets/alerts"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/chat"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/recent"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/days"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/stash"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/craft-bar"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/countdown"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/ticker"
+  },
+  {
+   "kind": "widget",
+   "path": "widgets/socials"
+  }
+ ]
+}

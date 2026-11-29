@@ -1,0 +1,115 @@
+{
+ "showFollow": {
+  "type": "checkbox",
+  "label": "Latest follower",
+  "value": true,
+  "group": "Ticker"
+ },
+ "followLabel": {
+  "type": "text",
+  "label": "Follower label",
+  "value": "Newest camper",
+  "group": "Ticker"
+ },
+ "showSub": {
+  "type": "checkbox",
+  "label": "Latest subscriber",
+  "value": true,
+  "group": "Ticker"
+ },
+ "subLabel": {
+  "type": "text",
+  "label": "Subscriber label",
+  "value": "Latest supplier",
+  "group": "Ticker"
+ },
+ "showTop": {
+  "type": "checkbox",
+  "label": "Top donation",
+  "value": true,
+  "group": "Ticker"
+ },
+ "topLabel": {
+  "type": "text",
+  "label": "Top donation label",
+  "value": "Top ore haul",
+  "group": "Ticker"
+ },
+ "showCheer": {
+  "type": "checkbox",
+  "label": "Latest cheer",
+  "value": false,
+  "group": "Ticker"
+ },
+ "cheerLabel": {
+  "type": "text",
+  "label": "Cheer label",
+  "value": "Brightest torch",
+  "group": "Ticker"
+ },
+ "seconds": {
+  "type": "number",
+  "label": "Seconds each",
+  "value": 8,
+  "min": 3,
+  "max": 60,
+  "group": "Ticker"
+ },
+ "material": {
+  "type": "dropdown",
+  "label": "Material set",
+  "value": "Timber",
+  "options": {
+   "Timber": "Timber",
+   "Stone": "Stone",
+   "Leather": "Leather"
+  },
+  "group": "Look"
+ },
+ "time": {
+  "type": "dropdown",
+  "label": "Time of day",
+  "value": "Day",
+  "options": {
+   "Day": "Day",
+   "Dusk": "Dusk",
+   "Night": "Night"
+  },
+  "group": "Look"
+ },
+ "cycleTime": {
+  "type": "button",
+  "label": "Cycle day / dusk / night",
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ember accent",
+  "value": "#E8832B",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

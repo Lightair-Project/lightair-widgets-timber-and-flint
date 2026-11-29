@@ -1,0 +1,83 @@
+{
+ "title": {
+  "type": "text",
+  "label": "Title",
+  "value": "The stash",
+  "group": "Stash"
+ },
+ "items": {
+  "type": "textfield",
+  "label": "Items (name|count, one per line)",
+  "value": "Cut logs|61\nIron ore|24\nFlint|12\nRope coils|8\nCooked meat|5\nTorches|3",
+  "group": "Stash"
+ },
+ "kindLabel": {
+  "type": "text",
+  "label": "Count label",
+  "value": "kinds",
+  "group": "Stash"
+ },
+ "emptyText": {
+  "type": "text",
+  "label": "When empty",
+  "value": "Stash is empty.",
+  "group": "Stash"
+ },
+ "material": {
+  "type": "dropdown",
+  "label": "Material set",
+  "value": "Timber",
+  "options": {
+   "Timber": "Timber",
+   "Stone": "Stone",
+   "Leather": "Leather"
+  },
+  "group": "Look"
+ },
+ "time": {
+  "type": "dropdown",
+  "label": "Time of day",
+  "value": "Day",
+  "options": {
+   "Day": "Day",
+   "Dusk": "Dusk",
+   "Night": "Night"
+  },
+  "group": "Look"
+ },
+ "cycleTime": {
+  "type": "button",
+  "label": "Cycle day / dusk / night",
+  "group": "Look"
+ },
+ "accent": {
+  "type": "colorpicker",
+  "label": "Ember accent",
+  "value": "#E8832B",
+  "group": "Look"
+ },
+ "plateOpacity": {
+  "type": "slider",
+  "label": "Plate opacity",
+  "value": 100,
+  "min": 60,
+  "max": 100,
+  "step": 5,
+  "group": "Look"
+ },
+ "textSize": {
+  "type": "slider",
+  "label": "Text size",
+  "value": 100,
+  "min": 80,
+  "max": 130,
+  "step": 5,
+  "group": "Look"
+ },
+ "reduceMotion": {
+  "type": "checkbox",
+  "label": "Reduce motion",
+  "value": false,
+  "group": "Look"
+ }
+}

@@ -1,0 +1,218 @@
+@font-face{font-family:'Alfa Slab One';src:url(fonts/alfa-slab-one-400-latin.woff) format('woff');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Semi Condensed';src:url(fonts/barlow-semi-condensed-500-latin.woff) format('woff');font-weight:500;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Semi Condensed';src:url(fonts/barlow-semi-condensed-600-latin.woff) format('woff');font-weight:600;font-style:normal;font-display:block}
+@font-face{font-family:'Barlow Semi Condensed';src:url(fonts/barlow-semi-condensed-700-latin.woff) format('woff');font-weight:700;font-style:normal;font-display:block}
+/* The packs' shared base, put in front of every widget's own style.css when a pack is built. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: transparent; overflow: hidden; }
+body { -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
+img.emote { display: inline-block; vertical-align: middle; }
+/* Reduce motion (the widget's setting, or the computer's): entrances become short fades, and
+   nothing loops. A widget's own CSS can refine this under .reduce-motion. */
+.reduce-motion *, .reduce-motion *::before, .reduce-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 160ms !important;
+}
+
+/* Timber & Flint: wood, stone and leather plates with corner rivets, dashed stitching, stamped caps. */
+:root {
+  --s: 1;
+  --ember: #E8832B;
+  --m1: #6B4A2B;
+  --m2: #4A311C;
+  --stitch: #E6C48A;
+  --rim: #2A1A10;
+  --tint: rgba(0, 0, 0, 0);
+  --po: 1;
+  --cream: #F4EBD6;
+  --tan: #EBD3A0;
+  --mute: #D8CDB4;
+  --ink: #1E1510;
+}
+body {
+  font-family: 'Barlow Semi Condensed', system-ui, sans-serif;
+  font-weight: 500;
+  color: var(--cream);
+}
+.root {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  font-family: 'Barlow Semi Condensed', system-ui, sans-serif;
+  font-weight: 500;
+  color: var(--cream);
+}
+.plate { position: relative; }
+.plate > .bg {
+  position: absolute;
+  inset: 0;
+  border-radius: 10px;
+  opacity: var(--po);
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 14px 14px, var(--rim) 0 3.5px, transparent 4.5px),
+    radial-gradient(circle at calc(100% - 14px) 14px, var(--rim) 0 3.5px, transparent 4.5px),
+    radial-gradient(circle at 14px calc(100% - 14px), var(--rim) 0 3.5px, transparent 4.5px),
+    radial-gradient(circle at calc(100% - 14px) calc(100% - 14px), var(--rim) 0 3.5px, transparent 4.5px),
+    repeating-linear-gradient(178deg, rgba(0, 0, 0, .1) 0 2px, transparent 2px 11px),
+    linear-gradient(180deg, var(--m1), var(--m2));
+  box-shadow: 0 0 0 3px var(--rim), 0 8px 18px rgba(0, 0, 0, .55), inset 0 0 26px rgba(0, 0, 0, .35);
+}
+.plate > .bg::before {
+  content: '';
+  position: absolute;
+  inset: 7px;
+  border: 2px dashed var(--stitch);
+  border-radius: 6px;
+  opacity: .55;
+}
+.plate > .bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--tint);
+  transition: background .35s ease;
+}
+.plate > .in { position: relative; }
+.stamp {
+  font-family: 'Alfa Slab One', 'Rockwell', serif;
+  font-weight: 400;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+.slab { font-family: 'Alfa Slab One', 'Rockwell', serif; font-weight: 400; }
+.tan { color: var(--tan); }
+.mute { color: var(--mute); }
+.ell { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.slot {
+  width: 84px;
+  height: 84px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: #161412;
+  box-shadow: inset 0 0 0 3px var(--rim), inset 0 0 0 5px #6d7173, 0 0 0 2px #6d7173;
+  position: relative;
+}
+.slot svg {
+  width: 66%;
+  height: 66%;
+  stroke: #1E1510;
+  stroke-width: 2.2;
+  stroke-linejoin: round;
+  stroke-linecap: round;
+}
+.rope {
+  height: 14px;
+  border-radius: 7px;
+  background: repeating-linear-gradient(115deg, #CDB07A 0 6px, #8D7445 6px 11px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, .5);
+}
+.stampin { animation: tb-stampin .45s cubic-bezier(.2, 1.4, .4, 1) both; }
+.rise { animation: tb-rise .3s ease-out both; }
+.ember { animation: tb-ember 2.4s ease-in-out infinite; }
+@keyframes tb-stampin {
+  0% { transform: scale(1.35); opacity: 0; }
+  60% { transform: scale(.97); opacity: 1; }
+  100% { transform: none; opacity: 1; }
+}
+@keyframes tb-rise {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes tb-ember {
+  0%, 100% { filter: brightness(1); }
+  40% { filter: brightness(1.18); }
+  70% { filter: brightness(.94); }
+}
+@keyframes tb-fadein {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.reduce-motion .ember { animation: none !important; filter: none; }
+.reduce-motion .stampin,
+.reduce-motion .rise { animation: tb-fadein .3s ease-out both !important; }
+
+.wrap {
+  position: absolute;
+  left: 120px;
+  top: 190px;
+  width: 760px;
+  opacity: 0;
+  pointer-events: none;
+}
+.wrap.on {
+  opacity: 1;
+  animation: tb-stampin .45s cubic-bezier(.2, 1.4, .4, 1) both;
+}
+.wrap.out {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity .35s ease-in, transform .35s ease-in;
+}
+.reduce-motion .wrap.on {
+  animation: tb-fadein .3s ease-out both !important;
+}
+.reduce-motion .wrap.out {
+  transform: none;
+  transition: opacity .25s ease-out !important;
+}
+.card {
+  width: 760px;
+  min-height: 230px;
+}
+.body {
+  min-height: 230px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 22px 44px;
+}
+.icon-slot {
+  width: 136px;
+  height: 136px;
+}
+.copy {
+  flex: 1;
+  min-width: 0;
+}
+.label {
+  font-size: calc(var(--s) * 19px);
+  line-height: 1.2;
+}
+.who {
+  font-size: calc(var(--s) * 58px);
+  line-height: 1.1;
+  letter-spacing: .01em;
+  color: var(--cream);
+}
+.line {
+  font-size: calc(var(--s) * 29px);
+  font-weight: 600;
+  line-height: 1.2;
+}
+.note {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 5px 16px;
+  max-width: 100%;
+  background: #F4EBD6;
+  color: #1E1510;
+  border-radius: 3px;
+  font-size: calc(var(--s) * 25px);
+  line-height: 1.2;
+  font-weight: 700;
+  transform: rotate(-1deg);
+  box-shadow: 0 2px 0 rgba(0, 0, 0, .4);
+  overflow-wrap: anywhere;
+}
+.note:empty {
+  display: none;
+}
+.note img.emote {
+  height: 1.15em;
+  vertical-align: -0.2em;
+}
