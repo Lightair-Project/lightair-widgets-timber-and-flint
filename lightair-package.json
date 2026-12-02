@@ -1,7 +1,7 @@
 {
  "id": "io.github.lightair-project.timber-and-flint",
  "name": "Timber & Flint",
- "version": "1.0.0",
+ "version": "1.0.1",
  "lightair": ">=1.1 <2",
  "licence": "MIT AND OFL-1.1",
  "author": "Lightair",
